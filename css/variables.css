@@ -1,0 +1,9 @@
+/* Paleta do Dr. Gabriel: azul-ardósia com areia (blazer da foto) */
+:root {
+  --brand: #3a5a7a; --brand-strong: #2a4763; --brand-deep: #1f3650; --gold: #e6d3b3; --accent: #b89a6a; --wine: #16263a; --wine-deep: #0f1b2a;
+  --bg-1: #f9f8f6; --bg-2: #f1eee9; --bg-3: #e6e0d6; --bg-4: #2a4763; --bg-5: #243f58; --bg-6: #1f3650; --bg-7: #172a3f;
+  --text: #1f2630; --text-muted: #4c5563; --text-on-dark: #fbf8f6; --text-on-dark-muted: #dbe3ec; --line: #e4e0d9;
+  --font-title: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
